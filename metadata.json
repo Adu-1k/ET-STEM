@@ -1,0 +1,6 @@
+{
+  "name": "ET STEM",
+  "description": "Digital platform for ET STEM, empowering high school students in robotics, AI, aviation tech, and engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
